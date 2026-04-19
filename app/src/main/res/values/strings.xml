@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LYN MART</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="search_hint">Tìm kiếm sản phẩm...</string>
+    <string name="add_to_cart">Thêm vào giỏ</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="place_order">Đặt hàng</string>
+    <string name="nav_profile">Tài khoản</string>
+</resources>

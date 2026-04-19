@@ -1,0 +1,266 @@
+[
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_product_spice.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_product_spice.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_promo.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_promo.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_noi_com_dien_mini.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\noi_com_dien_mini.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_chao_chong_dinh.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\chao_chong_dinh.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_checkout.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_order_list.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_order_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_nuoc_mam_phu_quoc.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\nuoc_mam_phu_quoc.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_admin_product.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_admin_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_rau_muong.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\rau_muong.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_admin_order.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_admin_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_status_tag.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_status_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_admin_list.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_admin_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_product_veggie.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_product_veggie.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_category_selected.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_category_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_order_detail.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_category_normal.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_category_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_product_drink.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_product_drink.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_category_tag.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_category_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\color_bottom_nav_color.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\color\\bottom_nav_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_add_button.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_add_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_thit_ga_ta.jpeg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\thit_ga_ta.jpeg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_product_meat.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_product_meat.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bap_cai.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bap_cai.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_product_snack.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_product_snack.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ca_thu_alt.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ca_thu_alt.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_remove.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_nuoc_ngot_pepsi.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\nuoc_ngot_pepsi.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_aquafina.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\aquafina.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_banh_oreo.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\banh_oreo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_seven_up.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\seven_up.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_qty_button_large.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_qty_button_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_snack_pringles.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\snack_pringles.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_khoai_tay.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\khoai_tay.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ca_chua_bi.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ca_chua_bi.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_tra_xanh_c2.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\tra_xanh_c2.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_nuoc_suoi_lavie.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\nuoc_suoi_lavie.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_dialog_product_form.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\dialog_product_form.xml"
+    },
+    {
+        "merged": "com.example.supermarket.app-merged_res-32:/layout_activity_login.xml.flat",
+        "source": "com.example.supermarket.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_orders.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_bg_qty_button.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\bg_qty_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ca_thu.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ca_thu.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_dau_an_neptune.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\dau_an_neptune.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_ic_cart.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\ic_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_thit_heo_ba_chi.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\thit_heo_ba_chi.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_order_success.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_order_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_binh_dun_sieu_tocc.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\binh_dun_sieu_tocc.jpg"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_item_admin_customer.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\item_admin_customer.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-merged_res-32:\\drawable_sua_th_true_milk.jpg.flat",
+        "source": "C:\\Users\\HeHe\\.gradle\\daemon\\9.0-milestone-1\\com.example.supermarket.app-main-34:\\drawable\\sua_th_true_milk.jpg"
+    }
+]

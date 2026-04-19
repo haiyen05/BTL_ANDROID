@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ADMIN - LYN MART" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/primary_green"/>
+    <Button android:id="@+id/btn_admin_products" android:layout_width="match_parent" android:layout_height="50dp" android:text="Quản lý sản phẩm" android:layout_marginTop="20dp" android:backgroundTint="@color/primary_green" android:textColor="@color/white"/>
+    <Button android:id="@+id/btn_admin_orders" android:layout_width="match_parent" android:layout_height="50dp" android:text="Quản lý đơn hàng" android:layout_marginTop="12dp" android:backgroundTint="@color/primary_green" android:textColor="@color/white"/>
+    <Button android:id="@+id/btn_admin_customers" android:layout_width="match_parent" android:layout_height="50dp" android:text="Quản lý khách hàng" android:layout_marginTop="12dp" android:backgroundTint="@color/primary_green" android:textColor="@color/white"/>
+    <Button android:id="@+id/btn_admin_logout" android:layout_width="match_parent" android:layout_height="50dp" android:text="Đăng xuất admin" android:layout_marginTop="12dp" android:backgroundTint="@color/status_cancelled" android:textColor="@color/white"/>
+</LinearLayout>

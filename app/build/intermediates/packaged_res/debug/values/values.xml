@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_orange">#E53935</color>
+    <color name="accent_orange_light">#FFCDD2</color>
+    <color name="background_light">#FFF5F5</color>
+    <color name="bottom_nav_selected">#C62828</color>
+    <color name="bottom_nav_unselected">#9E9E9E</color>
+    <color name="primary_green">#C62828</color>
+    <color name="primary_green_dark">#8E0000</color>
+    <color name="primary_green_light">#EF5350</color>
+    <color name="status_cancelled">#616161</color>
+    <color name="status_delivered">#2E7D32</color>
+    <color name="status_delivering">#D84315</color>
+    <color name="status_processing">#C62828</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_to_cart">Thêm vào giỏ</string>
+    <string name="app_name">LYN MART</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="nav_profile">Tài khoản</string>
+    <string name="place_order">Đặt hàng</string>
+    <string name="search_hint">Tìm kiếm sản phẩm...</string>
+    <style name="Theme.Supermarket" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/primary_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_green_dark</item>
+    </style>
+</resources>

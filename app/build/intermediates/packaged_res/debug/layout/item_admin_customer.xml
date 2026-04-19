@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+        <TextView android:id="@+id/tv_admin_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="16sp"/>
+        <TextView android:id="@+id/tv_admin_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/tv_admin_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textStyle="bold"/>
+        <Button android:id="@+id/btn_toggle_customer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Khóa" android:layout_marginTop="8dp" android:backgroundTint="@color/primary_green" android:textColor="@color/white"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
